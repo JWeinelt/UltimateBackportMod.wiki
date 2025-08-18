@@ -1,3 +1,4 @@
+# Navigation
 - [Installation](Installation)
 - [Features](Features)
 - [Configuration](Configuration)
