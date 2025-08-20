@@ -23,7 +23,7 @@ UBM brings the best features from newer Minecraft versions directly into **1.12.
 ## ⚡ Highlights
 - **Backported Blocks & Items:** Enjoy modern Minecraft content on 1.12.2  
 - **Backported Mobs & Mechanics:** Dolphins, bees, waterlogging, and more  
-- **Optional Config System:** Enable or disable features individually  
+- **Config System:** Enable or disable features individually. Almost everything is configurable!
 - **Community Assets:** Textures, models, and sounds created by contributors  
 
 ## 🤝 Join the Community
