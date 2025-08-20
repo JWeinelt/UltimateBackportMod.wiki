@@ -1,8 +1,9 @@
 # Navigation
-- [Installation](Installation)
-- [Features](Features)
-- [Configuration](Configuration)
-- [Compatibility](Compatibility)
-- [Contributing](Contributing)
+- [[Installation]]
+- [[Features]]
+- [[Configuration]]
+- [[Compatibility]]
+- [[Contributing]]
 - [Issue Reporting](Issue%20Reporting)
-- [FAQ](FAQ)
+- [[FAQ]]
+- [[The Story]]
