@@ -5,5 +5,7 @@
 - [[Compatibility]]
 - [[Contributing]]
 - [Issue Reporting](Issue%20Reporting)
+- Developers
+  - [[Pathfinder]]
 - [[FAQ]]
 - [[The Story]]
